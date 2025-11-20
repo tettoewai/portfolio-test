@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tet Toe Wai - Portfolio</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="header">
+      <div class="container">
+        <div class="logo">
+          <img
+            src="assets/images/logo.png"
+            alt="Tet Toe Wai Logo"
+            class="logo-image"
+          />
+          <span class="logo-text">Tet Toe Wai</span>
+        </div>
+
+        <nav class="nav">
+          <a href="#home" class="nav-item active">
+            <svg
+              class="nav-icon"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+              <polyline points="9 22 9 12 15 12 15 22"></polyline>
+            </svg>
+          </a>
+          <a href="#about" class="nav-item">About</a>
+          <a href="#projects" class="nav-item">Projects</a>
+          <a href="#contact" class="nav-item contact-link">Contact me</a>
+        </nav>
+
+        <div class="header-actions">
+          <a
+            class="btn btn-primary"
+            href="https://tettoewai.vercel.app/#contact"
+            target="_blank"
+            rel="noopener"
+          >
+            Hire me
+          </a>
+          <button
+            class="btn btn-icon theme-toggle"
+            id="theme-toggle"
+            aria-label="Toggle theme"
+          >
+            <svg
+              class="theme-icon sun-icon"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <circle cx="12" cy="12" r="5"></circle>
+              <line x1="12" y1="1" x2="12" y2="3"></line>
+              <line x1="12" y1="21" x2="12" y2="23"></line>
+              <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+              <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+              <line x1="1" y1="12" x2="3" y2="12"></line>
+              <line x1="21" y1="12" x2="23" y2="12"></line>
+              <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+              <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+            </svg>
+            <svg
+              class="theme-icon moon-icon"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <div class="grid-overlay"></div>
+      <span class="sparkle sparkle-1">✦</span>
+      <span class="sparkle sparkle-2">✦</span>
+      <div class="container">
+        <h1 class="hero-title">I build full-stack websites</h1>
+        <p class="hero-description">
+          I help founders and product teams move faster by designing delightful
+          interfaces, writing production React/Next.js, and wiring backend APIs
+          that scale.
+        </p>
+        <a
+          class="btn btn-primary btn-large"
+          href="https://tettoewai.vercel.app/#contact"
+          target="_blank"
+          rel="noopener"
+        >
+          Hire me
+        </a>
+      </div>
+    </section>
+
+    <!-- Technologies Footer -->
+    <section class="technologies">
+      <div class="container">
+        <span>Next.js</span>
+        <span class="sparkle-icon">✦</span>
+        <span>React</span>
+        <span class="sparkle-icon">✦</span>
+        <span>Tailwind CSS</span>
+        <span class="sparkle-icon">✦</span>
+        <span>PostgreSQL</span>
+      </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="process" id="about">
+      <div class="container">
+        <h2 class="section-title">
+          My process to develope website
+          <span class="sparkle-icon">✦</span>
+        </h2>
+
+        <div class="process-steps">
+          <div class="process-step">
+            <div class="step-number">1</div>
+            <div class="step-content">
+              <h3 class="step-title">Step 1: Discovery & Roadmapping</h3>
+              <p class="step-description">
+                I audit the brand, define success metrics, prioritize features,
+                and sketch the information architecture so everyone agrees on
+                the problem before we move pixels.
+              </p>
+              <div class="step-actions">
+                <button class="btn btn-outline">See brief</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="process-step">
+            <div class="step-number">2</div>
+            <div class="step-content">
+              <h3 class="step-title">Step 2: High‑fidelity UI & Prototype</h3>
+              <p class="step-description">
+                Using Figma, I translate the roadmap into responsive layouts,
+                motion references, and component guidelines that developers (or
+                no‑code tools) can reuse without guesswork.
+              </p>
+            </div>
+          </div>
+
+          <div class="process-step">
+            <div class="step-number">3</div>
+            <div class="step-content">
+              <h3 class="step-title">Step 3: Build, QA & Launch</h3>
+              <p class="step-description">
+                I develop the experience in Webflow/Next.js, connect CMS or
+                custom APIs, run device QA, then hand over a maintainable system
+                with Loom walkthroughs.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Projects -->
+    <section class="projects" id="projects">
+      <div class="container">
+        <h2 class="section-title">
+          Some Featured projects
+          <span class="sparkle-icon">✦</span>
+        </h2>
+
+        <div class="project-list">
+          <a href="https://restaurant-pos-ttw.vercel.app/" class="project-card">
+            <div>
+              <img
+                src="assets/images/restaurant-pos-image.png"
+                alt="Tet Toe Wai Logo"
+                class="project-image"
+              />
+            </div>
+            <div class="project-info">
+              <div class="project-number">1</div>
+              <h3 class="project-name">Restaurant POS</h3>
+              <p>A QR-based order system & Warehouse Management Systmem</p>
+              <div class="chip-container">
+                <div class="chip">Next.js - App Router</div>
+                <div class="chip">Tailwind Css - Css Framework</div>
+                <div class="chip">HeroUI (NextUI) - React UI Library</div>
+                <div class="chip">PostgreSQL (Prisma ORM)</div>
+              </div>
+            </div>
+          </a>
+
+          <a href="https://koungmon.vercel.app/" class="project-card">
+            <div>
+              <img
+                src="assets/images/koungmon-bakery-image.png"
+                alt="Tet Toe Wai Logo"
+                class="project-image"
+              />
+            </div>
+            <div class="project-info">
+              <div class="project-number">2</div>
+              <h3 class="project-name">Koung Mon</h3>
+              <p>A Bakery Showcase</p>
+              <div class="chip-container">
+                <div class="chip">Next.js - App Router</div>
+                <div class="chip">Tailwind Css - Css Framework</div>
+                <div class="chip">HeroUI (NextUI) - React UI Library</div>
+                <div class="chip">PostgreSQL (Prisma ORM)</div>
+              </div>
+            </div>
+          </a>
+
+          <a href="https://tettoewai.vercel.app/" class="project-card">
+            <div>
+              <img
+                src="assets/images/my-portfolio-image.png"
+                alt="Tet Toe Wai Logo"
+                class="project-image"
+              />
+            </div>
+            <div class="project-info">
+              <div class="project-number">3</div>
+              <h3 class="project-name">My Portfolio</h3>
+              <p>A Junior Full-Stack Developer Portfolio</p>
+              <div class="chip-container">
+                <div class="chip">HTML</div>
+                <div class="chip">CSS</div>
+                <div class="chip">Javascript</div>
+                <div class="chip">Tailwind Css - Css Framework</div>
+              </div>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+      <div class="container">
+        <h2 class="section-title">
+          Client testimonials
+          <span class="sparkle-icon">✦</span>
+        </h2>
+
+        <div class="testimonial-grid">
+          <div class="testimonial-card">
+            <div class="quote-mark">"</div>
+            <div class="testimonial-header">
+              <div class="testimonial-avatar"></div>
+              <div class="testimonial-info">
+                <div class="testimonial-name">Su Su Lwin</div>
+                <div class="testimonial-role">Product Lead · Mindspace</div>
+              </div>
+            </div>
+            <p class="testimonial-text">
+              “Tet Toe Wai turned our vague concept into a fully scoped roadmap
+              in two workshops. The first sprint already shipped value because
+              the dev assets were so precise.”
+            </p>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="quote-mark">"</div>
+            <div class="testimonial-header">
+              <div class="testimonial-avatar"></div>
+              <div class="testimonial-info">
+                <div class="testimonial-name">Ko Aung Kyaw</div>
+                <div class="testimonial-role">Founder · Koung Mon Bakery</div>
+              </div>
+            </div>
+            <p class="testimonial-text">
+              “He redesigned our ordering site, automated stock updates, and
+              trained the team in a week. Sales jumped 27% the next month.”
+            </p>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="quote-mark">"</div>
+            <div class="testimonial-header">
+              <div class="testimonial-avatar"></div>
+              <div class="testimonial-info">
+                <div class="testimonial-name">Han Zarni Htet</div>
+                <div class="testimonial-role">CTO · FreshPOS</div>
+              </div>
+            </div>
+            <p class="testimonial-text">
+              “Code handoff, Webflow build, even analytics—everything arrived
+              with documentation. It’s rare to find a designer who ships like an
+              engineer.”
+            </p>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="quote-mark">"</div>
+            <div class="testimonial-header">
+              <div class="testimonial-avatar"></div>
+              <div class="testimonial-info">
+                <div class="testimonial-name">Thida Aye</div>
+                <div class="testimonial-role">
+                  Operations Manager · YGN Eats
+                </div>
+              </div>
+            </div>
+            <p class="testimonial-text">
+              “We launched a multilingual marketing site in ten days. Every edit
+              is now self‑serve thanks to the CMS he configured.”
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+      <div class="grid-overlay"></div>
+      <span class="sparkle sparkle-3">✦</span>
+      <span class="sparkle sparkle-4">✦</span>
+      <div class="container">
+        <div class="contact-content">
+          <h2 class="contact-title">
+            Have an idea for a project?
+            <span class="sparkle-icon">✦</span>
+          </h2>
+          <p class="contact-description">
+            I’m based in Mandalay, Myanmar and available for full‑stack
+            freelance or contract roles. Call me at
+            <strong>09 784 389 463</strong> or drop a note at
+            <strong>tettoewai690@gmail.com</strong> to get a quick estimate and
+            roadmap.
+          </p>
+          <a
+            href="https://t.me/tettoewai"
+            target="_blank"
+            class="btn btn-primary btn-large"
+            >Send me a message</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-logo">
+          <img
+            src="assets/images/logo.png"
+            alt="Tet Toe Wai Logo"
+            class="logo-image"
+          />
+          <span class="logo-text">Tet Toe Wai</span>
+        </div>
+
+        <div class="social-links">
+          <a
+            href="https://tettoewai.vercel.app"
+            class="social-icon"
+            aria-label="Website"
+            target="_blank"
+            rel="noopener"
+          >
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <circle cx="12" cy="12" r="10"></circle>
+              <path
+                d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"
+              ></path>
+            </svg>
+          </a>
+          <a
+            href="https://t.me/tettoewai"
+            class="social-icon"
+            aria-label="Telegram"
+            target="_blank"
+            rel="noopener"
+          >
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M21.5 4.2 3.9 11.1c-1.2.5-1.2 1.2-.2 1.5l4.3 1.3 2.5 4c.3.5 1 .6 1.4.1l2.5-2.5 4.2 3.2c.5.4 1.1.2 1.2-.5l2-12.6c.2-1-.4-1.4-1.3-1Z"
+              />
+            </svg>
+          </a>
+          <a
+            href="https://www.facebook.com/tettoewai0"
+            class="social-icon"
+            aria-label="Facebook"
+            target="_blank"
+            rel="noopener"
+          >
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"
+              ></path>
+            </svg>
+          </a>
+          <a
+            href="https://www.linkedin.com/in/tettoewai/"
+            class="social-icon"
+            aria-label="LinkedIn"
+            target="_blank"
+            rel="noopener"
+          >
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-.9 1.9-1.8 3.9-1.8 4.1 0 4.9 2.5 4.9 5.8V21h-4v-5.3c0-1.3 0-3-1.9-3s-2.2 1.5-2.2 2.9V21H9z"
+              />
+            </svg>
+          </a>
+        </div>
+
+        <div class="footer-actions">
+          <a
+            class="btn btn-primary"
+            href="https://tettoewai.vercel.app/#contact"
+            target="_blank"
+            rel="noopener"
+          >
+            Hire me
+          </a>
+          <a
+            class="btn btn-icon"
+            href="https://tettoewai.vercel.app"
+            target="_blank"
+          >
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+              <circle cx="12" cy="7" r="4"></circle>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
